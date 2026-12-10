@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`5f0ad4d`](https://github.com/stdlib-js/stdlib/commit/5f0ad4d8fbc0339f6b088544b3d987c6ed916359) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/entropy` [(#17120)](https://github.com/stdlib-js/stdlib/pull/17120) _(by Kartik)_
 -   [`d82ab14`](https://github.com/stdlib-js/stdlib/commit/d82ab14b5ffae617360161af5308781231ff6691) - **test:** migrate `stats/base/dists/binomial/entropy` to ULP-based assertions [(#14588)](https://github.com/stdlib-js/stdlib/pull/14588) _(by Philipp Burckhardt)_
 -   [`f9dbbfa`](https://github.com/stdlib-js/stdlib/commit/f9dbbfaf48e1830f1c9fb685856eac2edba3fac6) - **docs:** fix C examples [(#11138)](https://github.com/stdlib-js/stdlib/pull/11138) _(by anee3, Athan Reines)_
 -   [`675c404`](https://github.com/stdlib-js/stdlib/commit/675c404341e210a6ff4d37477bbc3f79e927fd8d) - **bench:** refactor to use string interpolation in `stats/base/dists/binomial` [(#10176)](https://github.com/stdlib-js/stdlib/pull/10176) _(by Vishal Gaikwad)_
@@ -27,9 +28,10 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 -   Philipp Burckhardt
 -   Vishal Gaikwad
 -   anee3
